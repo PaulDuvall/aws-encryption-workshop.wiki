@@ -1,4 +1,4 @@
-![Mphasis Logo](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/mphasis-logo.png)
+![Mphasis Logo](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/img/mphasis-logo.png)
 
 Welcome to the Continuous Encryption on AWS Workshop. 
 
