@@ -31,8 +31,8 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [Lesson 4 Quiz](4.3) - 2 mins
 - [**Lesson 5: Key Management**](5.0) - **25 mins**
     - [Learning objectives](5.0a) - 1 min
-    - [5.1 About AWS KMS](5.1) - 0 mins
-    - [5.2 Create a customer-managed customer master key using AWS CloudFormation](5.2) - 0 mins
+    - [5.1 AWS Key Management Service (KMS)](5.1) - 0 mins
+    - [5.2 Create a Customer-Managed CMK using AWS CloudFormation](5.2) - 0 mins
     - [Lesson 5 Quiz](5.3) - 2 mins
 - [**Lesson 6: Detecting Encrypted Resources**](6.0) - **20 mins**
     - [Learning objectives](6.0a) - 1 min
