@@ -45,7 +45,7 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [Learning objectives](7.0a) - 1 min
     - [7.1 About AWS CloudTrail](7.1) - 8 mins
     - [7.2 Provision a CloudTrail log and view the JSON payload](7.2) - 10 mins
-    - [Lesson 7 Quiz](6.4) - 2 mins
+    - [Lesson 7 Quiz](7.3) - 2 mins
 - [**Lesson 8: Continuous Encryption**](8.0) - **25 mins**
     - [Learning objectives](8.0a) - 1 min
     - [8.1 Deployment pipeline for encryption prevention, detection and remediation workflow](8.2) - 10 mins
