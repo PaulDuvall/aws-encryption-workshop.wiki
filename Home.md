@@ -2,42 +2,6 @@
 
 Welcome to the Continuous Encryption on AWS Workshop. 
 
-
-Encryption In Transit (15 min)
-About encryption in transit for AWS Certificate Manager, Amazon CloudFront, and Elastic Load Balancing
-Exercise: Launch a website using Amazon CloudFront and AWS Certificate Manager
-Q&A (5 min)
-
-Break (10 min)
-
-Encryption At Rest (20 min)
-
-About 
-Exercise: 
-
-Key Management (25 min)
-
-About AWS KMS
-Exercise: Create a customer-managed customer master key using AWS CloudFormation
-Detecting Encrypted Resources (20 min)
-
-About AWS Config Rules
-Exercise: Launch a Managed Config Rule via AWS CloudFormation
-Q&A (5 min)
-
-Break (10 min)
-
-Logging Key Usage (20 min)
-
-About AWS CloudTrail
-Exercise: Provision a CloudTrail log and view the JSON payload
-Continuous Encryption (25 min)
-
-About AWS CodePipeline
-Exercise: Deployment pipeline for encryption detection and remediation workflow
-Summary and Q&A (15 min)
-
-
 <!-- TOC -->
 - [**Introduction**](0.0) - **10 mins**
 - [**The Current State of Encryption**](0.1)- **5 mins**
@@ -84,8 +48,8 @@ Summary and Q&A (15 min)
     - [Lesson 7 Quiz](6.4) - 2 mins
 - [**Lesson 8: Continuous Encryption**](8.0) - **25 mins**
     - [Learning objectives](8.0a) - 1 min
-    - [8.1 Deployment pipeline for encryption prevention, detection and remediation workflow](6.2) - 10 mins
-    - [Lesson 8 Quiz](6.4) - 2 mins
-- [**Summary**](7.0) - **3 mins**
+    - [8.1 Deployment pipeline for encryption prevention, detection and remediation workflow](8.2) - 10 mins
+    - [Lesson 8 Quiz](8.2) - 2 mins
+- [**Summary & Q&A**](9.0) - **3 mins**
 
 <!-- /TOC -->
