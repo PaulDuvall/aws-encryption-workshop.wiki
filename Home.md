@@ -48,9 +48,9 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [Lesson 7 Quiz](7.3) - 2 mins
 - [**Lesson 8: Continuous Encryption**](8.0) - **25 mins**
     - [Learning objectives](8.0a) - 1 min
-    - [8.1 Manually create encryption prevention, detection and remediation workflow in Console](8.2) - 20 mins
-    - [8.1 Deployment pipeline for encryption prevention, detection and remediation workflow](8.2) - 20 mins
-    - [Lesson 8 Quiz](8.2) - 2 mins
+    - [8.1 Manually create encryption prevention, detection and remediation workflow in Console](8.1) - 20 mins
+    - [8.2 Deployment pipeline for encryption prevention, detection and remediation workflow](8.2) - 20 mins
+    - [Lesson 8 Quiz](8.q) - 2 mins
 - [**Summary & Q&A**](9.0) - **15 mins**
 
 <!-- /TOC -->
