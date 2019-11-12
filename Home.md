@@ -14,12 +14,12 @@ Welcome to the Continuous Encryption on AWS Workshop.
 - [Lesson 1 Quiz](1.q) - 2 mins
 - [**Lesson 2: Developing with Encryption**](2.0) - **20 mins**
     - [Learning objectives](2.0a) - 1 min
-    - [2.1 Interact with the AWS Encryption SDK](2.1) - 0 mins
-    - [2.2 Create secrets in AWS Secrets Manager in Console](2.2) - 0 mins
+    - [2.1 AWS Encryption SDK](2.1) - 0 mins
+    - [2.2 AWS Secrets Manager](2.2) - 0 mins
     - [Lesson 2 Quiz](2.q) - 2 mins
 - [**Lesson 3: Encryption in Transit**](3.0) - **15 mins**
     - [Learning objectives](3.0a) - 1 min
-    - [3.1 Enable encryption in transit users using AWS Certificate Manager and Amazon CloudFront in Console](3.1) - 0 mins
+    - [3.1 AWS Certificate Manager and Amazon CloudFront in Console](3.1) - 0 mins
     - [3.2 Launch Encryption in Transit solution with AWS CloudFormation and AWS CodePipeline](3.2) - 0 mins
     - [Lesson 3 Quiz](3.3) - 2 mins
 - Q&A (5 min)
