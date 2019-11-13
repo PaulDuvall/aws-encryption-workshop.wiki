@@ -12,28 +12,28 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [1.2 AWS CodePipeline](1.2) - 0 mins
     - [1.3 Launch a deployment pipeline stack](1.3) - 0 mins
 - [Lesson 1 Quiz](1.q) - 2 mins
-- [**Lesson 2: Developing with Encryption**](2.0) - **20 mins**
+- [**Lesson 2: Key Management**](2.0) - **25 mins**
     - [Learning objectives](2.0a) - 1 min
-    - [2.1 AWS Encryption SDK](2.1) - 0 mins
-    - [2.2 AWS Secrets Manager](2.2) - 0 mins
+    - [2.1 Create KMS Keys in Console](2.1) - 0 mins
+    - [2.2 Create a Customer-Managed CMK using AWS CloudFormation](2.2) - 0 mins
     - [Lesson 2 Quiz](2.q) - 2 mins
-- [**Lesson 3: Encryption in Transit**](3.0) - **15 mins**
+- [**Lesson 3: Developing with Encryption**](3.0) - **20 mins**
     - [Learning objectives](3.0a) - 1 min
-    - [3.1 AWS Certificate Manager and Amazon CloudFront in Console](3.1) - 0 mins
-    - [3.2 Launch Encryption in Transit solution with AWS CloudFormation and AWS CodePipeline](3.2) - 0 mins
-    - [Lesson 3 Quiz](3.3) - 2 mins
+    - [3.1 AWS Encryption SDK](3.1) - 0 mins
+    - [3.2 AWS Secrets Manager](3.2) - 0 mins
+    - [Lesson 3 Quiz](3.q) - 2 mins
+- [**Lesson 4: Encryption in Transit**](4.0) - **15 mins**
+    - [Learning objectives](4.0a) - 1 min
+    - [4.1 AWS Certificate Manager and Amazon CloudFront in Console](4.1) - 0 mins
+    - [4.2 Launch Encryption in Transit solution with AWS CloudFormation and AWS CodePipeline](4.2) - 0 mins
+    - [Lesson 4 Quiz](4.q) - 2 mins
 - Q&A (5 min)
 - Break (10 min)
-- [**Lesson 4: Encryption at Rest**](4.0) - **20 mins**
-    - [Learning objectives](4.0a) - 1 min
-    - [4.1 Enable Encryption at rest for EBS, RDS, DynamoDB, and S3 in Console](4.1) - 0 mins
-    - [4.2 Encrypt a DynamoDB database with AWS CloudFormation and AWS CodePipeline](4.2) - 0 mins
-    - [Lesson 4 Quiz](4.q) - 2 mins
-- [**Lesson 5: Key Management**](Z.0) - **25 mins**
-    - [Learning objectives](Z.0a) - 1 min
-    - [Z.1 Create KMS Keys in Console](Z.1) - 0 mins
-    - [Z.2 Create a Customer-Managed CMK using AWS CloudFormation](Z.2) - 0 mins
-    - [Lesson 5 Quiz](Z.3) - 2 mins
+- [**Lesson 5: Encryption at Rest**](5.0) - **20 mins**
+    - [Learning objectives](5.0a) - 1 min
+    - [5.1 Encryption at rest for AWS EBS, Amazon RDS, Amazon DynamoDB, and Amazon S3](5.1) - 0 mins
+    - [5.2 Encrypt a DynamoDB database using AWS CloudFormation](5.2) - 0 mins
+    - [Lesson 5 Quiz](4.q) - 2 mins
 - [**Lesson 6: Detecting Encrypted Resources**](6.0) - **20 mins**
     - [Learning objectives](6.0a) - 1 min
     - [6.1 Create AWS Config Rules and Amazon CloudWatch Event Rules in Console](6.1) - 0 mins
