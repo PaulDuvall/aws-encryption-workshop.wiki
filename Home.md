@@ -29,11 +29,11 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [4.1 Enable Encryption at rest for EBS, RDS, DynamoDB, and S3 in Console](4.1) - 0 mins
     - [4.2 Encrypt a DynamoDB database with AWS CloudFormation and AWS CodePipeline](4.2) - 0 mins
     - [Lesson 4 Quiz](4.q) - 2 mins
-- [**Lesson 5: Key Management**](5.0) - **25 mins**
-    - [Learning objectives](5.0a) - 1 min
-    - [5.1 Create KMS Keys in Console](5.1) - 0 mins
-    - [5.2 Create a Customer-Managed CMK using AWS CloudFormation](5.2) - 0 mins
-    - [Lesson 5 Quiz](5.3) - 2 mins
+- [**Lesson 5: Key Management**](Z.0) - **25 mins**
+    - [Learning objectives](Z.0a) - 1 min
+    - [Z.1 Create KMS Keys in Console](Z.1) - 0 mins
+    - [Z.2 Create a Customer-Managed CMK using AWS CloudFormation](Z.2) - 0 mins
+    - [Lesson 5 Quiz](Z.3) - 2 mins
 - [**Lesson 6: Detecting Encrypted Resources**](6.0) - **20 mins**
     - [Learning objectives](6.0a) - 1 min
     - [6.1 Create AWS Config Rules and Amazon CloudWatch Event Rules in Console](6.1) - 0 mins
