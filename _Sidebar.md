@@ -39,7 +39,7 @@
 * [**Lesson 7: Logging Key Usage**](7.0)
   * [Learning objectives](7.0a)
   * [7.1 Create an AWS CloudTrail log in Console](7.1)
-  * [7.2 Provision a CloudTrail log and view the JSON payload](7.2)
+  * [7.2 Provision a CloudTrail log in CloudFormation and view the JSON payload](7.2)
   * [Lesson 7 Quiz](7.q)
 * [**Lesson 8: Continuous Encryption**](8.0)
   * [Learning objectives](8.0a)
