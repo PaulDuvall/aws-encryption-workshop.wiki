@@ -31,7 +31,7 @@
   * [Lesson 5 Quiz](5.q)
 * [**Lesson 6: Detecting Encrypted Resources**](6.0)
   * [Learning objectives](6.0a)
-  * [6.1 About AWS Config Rules and Amazon CloudWatch Event Rules](6.1)
+  * [6.1 Create AWS Config Rules and Amazon CloudWatch Event Rules in Console](6.1)
   * [6.2 Launch a Managed Config Rule and CloudWatch Event Rule via AWS CloudFormation](6.2)
   * [Lesson 6 Quiz](6.q)
 * Q&A (5 min)
