@@ -12,3 +12,4 @@
 * [4.2 Launch Encryption in Transit solution with AWS Certificate Manager and Amazon CloudFront](4.2) - Ensure the examples are working according to latest code.
 * [5.1 Enable Encryption at rest for EBS, RDS, DynamoDB, and S3 in Console](5.1) - Walk through examples to ensure they still work.
 * [5.2 Encryption at Rest with DynamoDB in CloudFormation](5.2) - Walk through examples to ensure they still work.
+* [7.2 Provision a CloudTrail log and view the JSON payload](7.2) - Update the Athena example.
