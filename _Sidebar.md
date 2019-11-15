@@ -1,4 +1,4 @@
-* [**Changes**](10-Changes)
+* [**Changes**](10)
 * [**Introduction**](0.0)
 * [**The Current State of Encryption**](0.1)
 * [**Setup Development Environment**](0.2)
