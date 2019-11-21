@@ -6,4 +6,5 @@
 * [Lesson 6: Detecting Encrypted Resources](6.0) - List of sublessons.
 * [Lesson 7: Logging Key Usage](7.0) - List of sublessons.
 * [Lesson 8: Continuous Encryption](8.0) - List of sublessons.
+* Add slides to address architecture and concepts.
 
