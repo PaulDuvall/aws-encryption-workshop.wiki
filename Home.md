@@ -47,6 +47,6 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [8.1 Manually create encryption prevention, detection, and remediation workflow in Console](8.1) - 15 mins 
     - [8.2 Deployment pipeline for encryption prevention, detection, and remediation workflow in CloudFormation](8.2) - 15 mins 
     - [Lesson 8 Quiz](8.q) - 3 mins
-- [**Summary & Q&A**](9.0) - **3 mins**
+- [**Course Summary**](9.0) - **3 mins**
 
 <!-- /TOC -->
