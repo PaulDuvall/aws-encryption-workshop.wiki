@@ -31,7 +31,7 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [Learning objectives](5.0a) - 1 min
     - [5.1 Encryption at rest for AWS EBS, Amazon RDS, Amazon DynamoDB, and Amazon S3](5.1) - 11 mins
     - [5.2 Encrypt a DynamoDB database using AWS CloudFormation](5.2) - 15 mins
-    - [Lesson 5 Quiz](4.q) - 3 mins
+    - [Lesson 5 Quiz](5.q) - 3 mins
 - [**Lesson 6: Detecting Encrypted Resources**](6.0) - **35 mins**
     - [Learning objectives](6.0a) - 1 min
     - [6.1 Create AWS Config Rules and Amazon CloudWatch Event Rules in Console](6.1) - 15 mins
