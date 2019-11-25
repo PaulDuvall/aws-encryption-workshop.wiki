@@ -34,8 +34,8 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [Lesson 5 Quiz](5.q) - 3 mins
 - [**Lesson 6: Detecting Encrypted Resources**](6.0) - **35 mins**
     - [Learning objectives](6.0a) - 1 min
-    - [6.1 Create AWS Config Rules and Amazon CloudWatch Event Rules in Console](6.1) - 15 mins
-    - [6.2 Launch a Managed Config Rule and CloudWatch Event Rule via AWS CloudFormation](6.2) - 15 mins
+    - [6.1 Create AWS Config Rules in Console](6.1) - 15 mins
+    - [6.2 Launch a Managed Config Rule via AWS CloudFormation](6.2) - 15 mins
     - [Lesson 6 Quiz](6.q) - 3 mins
 - [**Lesson 7: Logging Key Usage**](7.0) - **25 mins**
     - [Learning objectives](7.0a) - 1 min
