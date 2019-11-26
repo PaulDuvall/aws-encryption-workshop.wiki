@@ -40,3 +40,4 @@ taskcat test run
 
 * [A deep dive into testing with TaskCat](https://aws.amazon.com/blogs/infrastructure-and-automation/a-deep-dive-into-testing-with-taskcat/) - Learn more about TaskCat tokens and other concepts.
 * [TaskCat Project](https://github.com/aws-quickstart/taskcat) - Open source project in GitHub.
+* [Docker Images Provided by CodeBuild](https://docs.aws.amazon.com/codebuild/latest/userguide/build-env-ref-available.html)
