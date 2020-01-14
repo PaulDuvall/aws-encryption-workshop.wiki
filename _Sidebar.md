@@ -42,4 +42,4 @@
   * [8.1 Manually create encryption prevention, detection, and remediation workflow in Console](8.1)
   * [8.2 Deployment pipeline for encryption prevention, detection, and remediation workflow in CloudFormation](8.2)
   * [Lesson 8 Quiz](8.q)
-* [**Summary & Q&A**](9.0)
+* [**Summary**](9.0)
