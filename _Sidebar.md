@@ -16,7 +16,7 @@
 * [**Lesson 3: Developing with Encryption**](3.0)
   * [Learning objectives](3.0a)
   * [3.1 AWS Encryption SDK](3.1)
-  * [**3.2 AWS Secrets Manager**](3.2)
+  * [3.2 AWS Secrets Manager](3.2)
   * [Lesson 3 Quiz](3.q)
 * [**Lesson 4: Encryption in Transit**](4.0)
   * [Learning objectives](4.0a)
