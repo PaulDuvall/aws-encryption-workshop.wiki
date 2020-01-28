@@ -7,7 +7,7 @@
   * [1.1 AWS CloudFormation](1.1)
   * [1.2 AWS CodePipeline](1.2)
   * [1.3 Launch a deployment pipeline stack](1.3)
-* [Lesson 1 Quiz](1.q)
+  * [Lesson 1 Quiz](1.q)
 * [**Lesson 2: Key Management**](2.0)
   * [Learning objectives](2.0a)
   * [2.1 Create KMS Keys in Console](2.1)
