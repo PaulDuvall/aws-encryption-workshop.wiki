@@ -28,6 +28,10 @@ AWS Certificate Manager - a service that helps provision, manage, and deploy pub
 Amazon CloudFront - a service that provides a fast, highly secure and programmable content delivery network (CDN).
 AWS Secrets Manager - a service that allows you to easily rotate, manage, and retrieve database credentials, API keys, and other secrets through their lifecycle.
 
+This Continuous Encryption on AWS LiveLesson is part of The DevSecOps on AWS Series with Pearson. The focus of which is to help security and compliance professionals and software engineers define preventive, detective, and responsive controls as code that are part of software delivery workflows.
+
+These automated controls help protect workloads, mitigate threats and vulnerabilities, provide visibility over the operation of your deployments, and drive remediation of potential deviations from your security baselines on AWS.
+
 ==========EXAMPLES==========
 
 All of the examples in this course are automated via AWS CloudFormation. AWS CodePipeline is the service used for continuous delivery of encryption in this course. All of the examples are available from a GitHub repository that will be referenced throughout this course: https://github.com/PaulDuvall/aws-encryption-workshop/.
