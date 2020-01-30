@@ -40,7 +40,7 @@ Welcome to the Continuous Encryption on AWS Workshop.
 - [**Lesson 7: Logging Key Usage**](7.0) - **25 mins**
     - [Learning objectives](7.0a) - 1 min
     - [7.1 Create an AWS CloudTrail log in Console](7.1) - 6 mins
-    - [7.2 Provision a CloudTrail log and search for a KMS key](7.2) - 15 mins 
+    - [7.2 Provision a CloudTrail log and Search KMS keys](7.2) - 15 mins 
     - [Lesson 7 Quiz](7.q) - 3 mins 
 - [**Lesson 8: Continuous Encryption**](8.0) - **35 mins**
     - [Learning objectives](8.0a) - 1 min
