@@ -32,7 +32,7 @@
   * [6.1 Create AWS Config Rules for Encryption in Console](6.1)
   * [6.2 Launch a Managed Config Rule for Encryption via AWS CloudFormation](6.2)
   * [Lesson 6 Quiz](6.q)
-* [**Lesson 7: Logging Key Usage**](7.0)
+* [**Lesson 7: Logging and Searching KMS Keys**](7.0)
   * [Learning objectives](7.0a)
   * [7.1 Create an AWS CloudTrail log in Console](7.1)
   * [7.2 Provision a CloudTrail log and Search KMS keys](7.2)

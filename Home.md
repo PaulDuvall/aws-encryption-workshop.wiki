@@ -37,7 +37,7 @@ Welcome to the Continuous Encryption on AWS Workshop.
     - [6.1 Create AWS Config Rules in Console](6.1) - 15 mins
     - [6.2 Launch a Managed Config Rule via AWS CloudFormation](6.2) - 15 mins
     - [Lesson 6 Quiz](6.q) - 3 mins
-- [**Lesson 7: Logging Key Usage**](7.0) - **25 mins**
+- [**Lesson 7: Logging and Searching KMS Keys**](7.0) - **25 mins**
     - [Learning objectives](7.0a) - 1 min
     - [7.1 Create an AWS CloudTrail log in Console](7.1) - 6 mins
     - [7.2 Provision a CloudTrail log and Search KMS keys](7.2) - 15 mins 
