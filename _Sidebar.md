@@ -1,4 +1,5 @@
 * [**Introduction**](0.0)
+* [**Labs**](Labs)
 * [**The Current State of Encryption**](0.1)
 * [**Setup Development Environment**](0.2)
 * [**Lesson 1: Automating AWS Resources**](1.0)

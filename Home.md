@@ -3,20 +3,21 @@
 Welcome to the Continuous Encryption on AWS Workshop. 
 
 <!-- TOC -->
-- [**Introduction**](0.0) - **4 mins**
-- [**The Current State of Encryption**](0.1) - **6 mins**
-- [**Setup Development Environment**](0.2) - **5 mins**
+- [**Introduction**](0.0)
+- [**Labs**](Labs)
+- [**The Current State of Encryption**](0.1)
+- [**Setup Development Environment**](0.2)
 - [**Lesson 1: Automating AWS Resources**](1.0) - **35 mins**
-    - [Learning objectives](1.0a) - 1 min
-    - [1.1 AWS CloudFormation](1.1) - 10 mins
-    - [1.2 AWS CodePipeline](1.2) - 10 mins
-    - [1.3 Launch a deployment pipeline stack](1.3) - 10 mins
-- [Lesson 1 Quiz](1.q) - 3 mins
+    - [Learning objectives](1.0a)
+    - [1.1 AWS CloudFormation](1.1)
+    - [1.2 AWS CodePipeline](1.2)
+    - [1.3 Launch a deployment pipeline stack](1.3)
+- [Lesson 1 Quiz](1.q)
 - [**Lesson 2: Key Management**](2.0) - **30 mins**
-    - [Learning objectives](2.0a) - 1 min
-    - [2.1 Create KMS Keys in Console](2.1) - 10 mins
-    - [2.2 Create a Customer-Managed CMK using AWS CloudFormation](2.2) - 15 mins
-    - [Lesson 2 Quiz](2.q) - 3 mins
+    - [Learning objectives](2.0a)
+    - [2.1 Create KMS Keys in Console](2.1)
+    - [2.2 Create a Customer-Managed CMK using AWS CloudFormation](2.2)
+    - [Lesson 2 Quiz](2.q)
 - [**Lesson 3: Developing with Encryption**](3.0) - **30 mins**
     - [Learning objectives](3.0a) - 1 min
     - [3.1 AWS Encryption SDK](3.1) - 10 mins

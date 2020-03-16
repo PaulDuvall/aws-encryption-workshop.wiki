@@ -1,3 +1,5 @@
+Continuous Encryption on AWS Labs and Quizzes. 
+
 Lesson | Lab Name
 ---------- | ------------
 Lesson 0 | [Setup Development Environment](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/0.2)
