@@ -5,7 +5,7 @@ Lesson | Lab Name
 0 | [Setup Development Environment](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/0.2)
 1 | [Create a CloudFormation Stack CLI](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.1#cli)
 1 | [Create a CloudFormation Stack Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.1#launch-cloudformation-stack-from-console)
-1 | [Create a CodePipeline Pipeline in Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.2#create-a-deployment-pipeline-using-aws-codepipeline)
+1 | [Create a CodePipeline Pipeline in Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.2#clone-the-codecommit-repository)
 1 | [Create a CodePipeline CloudFormation Stack](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.3)
 1 | [Quiz](1.q)
 2 | [Create a Customer Master Key in AWS KMS](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/2.1#create-a-customer-master-key-in-aws-kms)
