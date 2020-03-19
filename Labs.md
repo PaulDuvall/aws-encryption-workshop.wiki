@@ -22,10 +22,10 @@ Lesson | Lab Name | Runtime (mins)
 5 | AWS CloudFormation: [Create a KMS Key](5.2#create-a-kms-key), [Create an S3 Bucket with KMS Encryption](5.2#create-an-s3-bucket-with-kms-encryption), [Create an EBS Volume](5.2#create-an-ebs-volume), and [Create a DynamoDB Table](5.2#create-a-dynamodb-table) | 1 each
 5 | [Quiz](5.q) | 3
 6 | [Create AWS Config Rules for Encryption in Console](6.1) | N/A
-6 | [Launch a Managed Config Rule for Encryption via AWS CloudFormation](6.2#step-2-create-and-store-source-files) | 5
+6 | [Launch a Managed Config Rule for Encryption via AWS CloudFormation](6.2#step-2-create-and-store-source-files) | 3
 6 | [Quiz](6.q) | 3
 7 | [Create an AWS CloudTrail log in Console](7.1) | N/A
-7 | [Search for KMS Key Usage](7.2) | 10
+7 | [Search for KMS Key Usage](7.2) |  N/A
 7 | [Quiz](7.q) | 3
 8 | [Create encryption prevention, detection and remediation workflow in Console](8.1) | N/A
 8 | [Deployment pipeline for encryption prevention, detection and remediation workflow](8.2) | 10
