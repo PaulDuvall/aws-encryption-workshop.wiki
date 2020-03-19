@@ -8,12 +8,12 @@ Lesson | Lab Name | Runtime mins
 1 | [Create a CodePipeline Pipeline in Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.2#clone-the-codecommit-repository) | N/A
 1 | [Create a CodePipeline CloudFormation Stack](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.3) | 1
 1 | [Quiz](1.q) | 3
-2 | [Create a Customer Master Key in AWS KMS](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/2.1#create-a-customer-master-key-in-aws-kms) | 3
+2 | [Create a Customer Master Key in AWS KMS in Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/2.1#create-a-customer-master-key-in-aws-kms) | N/A
 2 | [Create a Customer-Managed CMK using AWS CloudFormation](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/2.2) | 2
 2 | [Quiz](2.q) | 3
-3 | [Encrypt and Decrypt Text using the Encryption SDK](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/3.1#create-a-customer-master-key-in-aws-kms) | 3
+3 | [Encrypt and Decrypt Text using the Encryption SDK](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/3.1#create-a-customer-master-key-in-aws-kms) | N/A
 3 | [Create a Secret in AWS Secrets Manager Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/3.2#create-a-secret-in-aws-secrets-manager) | N/A
-3 | [Automate RDS Automatic RDS Secrets Rotation](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/3.2#alternative---deploy-in-one-command) | 20
+3 | [Automate RDS Automatic RDS Secrets Rotation](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/3.2#alternative---deploy-in-one-command) | 16
 3 | [Quiz](3.q) | 3
 4 | [Create AWS Certificate Manager and Amazon CloudFront in Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/4.1) | N/A
 4 | [Launch Encryption in Transit solution with AWS Certificate Manager and Amazon CloudFront](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/4.2) | 15
