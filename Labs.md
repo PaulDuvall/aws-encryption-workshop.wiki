@@ -2,8 +2,8 @@ Continuous Encryption on AWS Labs and Quizzes.
 
 Lesson | Lab Name | Runtime (mins)
 ---------- | ------------ | ------------
-0 | [Setup Development Environment](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/0.2) | 10
-1 | [Create a CloudFormation Stack CLI](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.1#cli) | 1
+0 | [Setup Development Environment](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/0.2) | N/A
+1 | [Create a CloudFormation Stack CLI](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.1#cli) | N/A
 1 | [Create a CloudFormation Stack Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.1#launch-cloudformation-stack-from-console) | N/A
 1 | [Create a CodePipeline Pipeline in Console](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.2#clone-the-codecommit-repository) | N/A
 1 | [Create a CodePipeline CloudFormation Stack](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.3) | 1
