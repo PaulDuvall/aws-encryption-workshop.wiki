@@ -1,6 +1,6 @@
 Continuous Encryption on AWS Labs and Quizzes. 
 
-Lesson | Lab Name | Runtime mins
+Lesson | Lab Name | Runtime (mins)
 ---------- | ------------ | ------------
 0 | [Setup Development Environment](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/0.2) | 10
 1 | [Create a CloudFormation Stack CLI](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/1.1#cli) | 1
