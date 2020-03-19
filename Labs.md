@@ -28,5 +28,5 @@ Lesson | Lab Name | Runtime (mins)
 7 | [Search for KMS Key Usage](7.2) |  N/A
 7 | [Quiz](7.q) | 3
 8 | [Create encryption prevention, detection and remediation workflow in Console](8.1) | N/A
-8 | [Deployment pipeline for encryption prevention, detection and remediation workflow](8.2) | 5 (without failures)
+8 | [Deployment pipeline for encryption prevention, detection and remediation workflow](8.2) | 5 (no fail)
 8 | [Quiz](8.q) | 3
